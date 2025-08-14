@@ -1,0 +1,4 @@
+selenium>=4.11.2
+webdriver-manager>=4.0.1
+pillow>=10.0.0
+pytesseract>=0.3.10

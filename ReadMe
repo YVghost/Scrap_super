@@ -1,0 +1,30 @@
+# Instalación de Tesseract OCR y Configuración del Entorno
+
+Este proyecto utiliza **Python**, **Selenium** y **Tesseract OCR** para automatizar la descarga de estados financieros desde el portal de la Superintendencia de Compañías de Ecuador.
+
+---
+
+## 1. Instalación de Tesseract
+
+### Windows
+
+1. Descarga el instalador oficial de Tesseract para Windows desde [Tesseract at UB Mannheim](https://github.com/UB-Mannheim/tesseract/wiki).
+2. Ejecuta el instalador y toma nota de la ruta de instalación. Por defecto suele ser:
+
+3. Asegúrate de que la ruta se agregue al PATH de tu sistema (opcional, si quieres usarlo desde CMD).
+
+### MacOS
+
+```bash
+brew install tesseract
+
+###linux
+
+sudo apt update
+sudo apt install tesseract-ocr
+
+
+import pytesseract
+
+pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe" ##cambiar esta linea en el script con la ruta de instalacion actual de tesseract
+# pytesseract.pytesseract.tesseract_cmd = "/usr/bin/tesseract"  # Linux / Mac

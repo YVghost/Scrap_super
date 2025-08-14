@@ -1,0 +1,18 @@
+# Entorno virtual
+venv/
+*.pyc
+__pycache__/
+
+# Archivos de salida / descargas
+archivos/
+
+# Capturas y temporales
+*.png
+*.zip
+
+# Logs
+*.log
+
+# Configuración de IDE
+.vscode/
+.idea/
